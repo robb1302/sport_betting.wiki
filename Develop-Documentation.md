@@ -20,7 +20,8 @@
 * config.py: Python configuration file storing project settings.
 
 * data: Directory for storing project-related data and datasets.
-experiments: This subfolder is likely used to store data related to experimental work, research, or projects. It can contain datasets and files generated during experimentation.
+
+   * experiments: This subfolder is likely used to store data related to experimental work, research, or projects. It can contain datasets and files generated during experimentation.
 
   *  experiments: This subfolder is likely used to store data related to experimental work, research, or projects. It can contain datasets and files generated during experimentation.
 
@@ -57,7 +58,8 @@ experiments: This subfolder is likely used to store data related to experimental
 * requirements.txt: File listing Python dependencies and their versions.
 
 * scripts: Directory containing executable and utility scripts.
-batch_runs: This subcomponent or folder might be used to organize scripts or processes related to running batch operations or tasks in your project. Batch runs typically involve processing data or executing tasks in bulk.
+   
+* batch_runs: This subcomponent or folder might be used to organize scripts or processes related to running batch operations or tasks in your project. Batch runs typically involve processing data or executing tasks in bulk.
 
    * deploy_results: The "deploy_results" subcomponent could be associated with scripts or processes responsible for deploying or presenting the results of your project, such as reports, dashboards, or web applications.
 
