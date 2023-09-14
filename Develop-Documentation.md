@@ -22,7 +22,7 @@
 * data: Directory for storing project-related data and datasets.
 experiments: This subfolder is likely used to store data related to experimental work, research, or projects. It can contain datasets and files generated during experimentation.
 
-* * experiments: This subfolder is likely used to store data related to experimental work, research, or projects. It can contain datasets and files generated during experimentation.
+ *  experiments: This subfolder is likely used to store data related to experimental work, research, or projects. It can contain datasets and files generated during experimentation.
 
  * fixtures: The "fixtures" subfolder may contain predefined data or test data used in automated testing or as reference data for the project.
 
