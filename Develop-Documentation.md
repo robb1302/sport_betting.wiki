@@ -40,6 +40,15 @@ experiments: This subfolder is likely used to store data related to experimental
 
 
 * src: Directory likely containing the project's source code and core logic.
+   * data: This subfolder within "src" may contain code related to data processing, data loading, or data management. It could include scripts for reading data from external sources, data preprocessing, or generating datasets.
+
+   * deploy: The "deploy" subfolder is likely used for code related to deployment tasks. This could include scripts or configurations for deploying the project, setting up servers, or managing deployment-specific settings.
+
+   * features: This subfolder typically contains code related to feature engineering. Feature engineering involves creating new features or transforming existing ones to improve machine learning models or analysis.
+
+   * models: The "models" subfolder is likely where code for defining, training, and using machine learning models is located. It may contain scripts or modules for machine learning algorithms, model evaluation, and model deployment.
+
+   * utils: The "utils" subfolder typically holds utility or helper functions that are used across different parts of the project. These functions may provide common functionalities like data processing, logging, or general-purpose tools used by the project.
 
 * streamlit_app.py: Main entry point for a Streamlit web application, serving as the project's frontend.
 
