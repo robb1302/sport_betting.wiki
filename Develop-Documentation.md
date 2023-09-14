@@ -57,5 +57,16 @@ experiments: This subfolder is likely used to store data related to experimental
 * requirements.txt: File listing Python dependencies and their versions.
 
 * scripts: Directory containing executable and utility scripts.
+batch_runs: This subcomponent or folder might be used to organize scripts or processes related to running batch operations or tasks in your project. Batch runs typically involve processing data or executing tasks in bulk.
+
+   * deploy_results: The "deploy_results" subcomponent could be associated with scripts or processes responsible for deploying or presenting the results of your project, such as reports, dashboards, or web applications.
+
+   * evaluate_model: This subcomponent may contain scripts or processes dedicated to evaluating machine learning models used in your project. Model evaluation often includes metrics and analysis of model performance.
+
+   * process_data: The "process_data" subcomponent is likely used for scripts or processes that handle data preprocessing, cleaning, or transformation tasks. Data processing is a critical step in many data-centric projects.
+
+   * provide_data: This subcomponent may involve scripts or processes responsible for providing or serving data to other parts of your project, such as models or visualizations. It could include data access or API-related code.
+
+   * train_model: The "train_model" subcomponent typically contains scripts or processes related to training machine learning models. This is a fundamental step in machine learning projects where models learn patterns from data.
 
 * .github: Directory that may contain GitHub-specific configuration files and workflows.
